@@ -8,7 +8,7 @@
 </details>
 
 ***
-<details open>
+<details>
 <summary>Does this</summary>
 <br>
 Work?
