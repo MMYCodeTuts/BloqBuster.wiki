@@ -9,7 +9,9 @@
 
 ***
 <details>
-<summary> [Section 1: Hello World!](https://github.com/MMYCodeTuts/BloqBuster/wiki/Section-1:-Hello-World!) </summary>
+<summary> 
+[Section 1: Hello World!](https://github.com/MMYCodeTuts/BloqBuster/wiki/Section-1:-Hello-World!) 
+</summary>
 <br>
 Work?
 </details>
