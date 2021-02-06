@@ -12,7 +12,7 @@ Welcome to the BloqBuster wiki! This replaces any real site or blog. The guides 
 * Redis
 
 **Road Map**
-* [Section 1: Hello World!](https://github.com/MMYCodeTuts/BloqBuster/wiki/Section-1:-Hello-World!)
+* [Section 1: Hello World!](https://github.com/MMYCodeTuts/BloqBuster/wiki/Section-1---Hello-World!)
   *  Simple end point with a get request to retrieve the string "Hello World!"
 * Section 2: Let's find a movie.
   * GET Endpoint to find a movie by genre calling out to a third party.
