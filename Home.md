@@ -12,13 +12,14 @@ Welcome to the BloqBuster wiki! This replaces any real site or blog. The guides 
 * Redis
 
 **Road Map**
-* Part 1: Hello World!
+* Section 1: Hello World!
   *  Simple end point with a get request to retrieve the string "Hello World!"
-* Part 2: Let's find a movie.
+  * [Hello World!](https://github.com/MMYCodeTuts/BloqBuster/wiki/Section-1:-Hello-World!)
+* Section 2: Let's find a movie.
   * GET Endpoint to find a movie by genre calling out to a third party.
-* Part 3: Let's make a user.
+* Section 3: Let's make a user.
   * POST Endpoint to create a user.
-* Part 4: Let's secure their password in storage.
+* Section 4: Let's secure their password in storage.
   * We will update the way their password is stored so it isn't just sitting in the DB naked.
 
 
