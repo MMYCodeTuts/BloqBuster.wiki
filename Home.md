@@ -6,10 +6,8 @@ Welcome to the BloqBuster wiki! This replaces any real site or blog. The guides 
 * Kotlin
 * Spring Boot
 * Postgresql
-* Rest Assured
 * RabbitMQ
 * Docker
-* Mockoon
 * Grafana
 * Redis
 
