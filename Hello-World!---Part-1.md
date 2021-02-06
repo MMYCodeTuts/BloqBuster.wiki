@@ -21,7 +21,10 @@ package com.mmycodetuts.BloqBuster.helloWorld
 import org.junit.jupiter.api.Test
 
 class HelloWorldControllerTest {
-    
+
+    @Test
+    fun `when calling get hello world then hello world is returned`() {
+    }
 }
 </code></pre>
 
