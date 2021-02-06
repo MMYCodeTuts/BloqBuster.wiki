@@ -15,7 +15,7 @@ _Before starting, you should have either created a new project similar to the ba
 Let's start by taking a breath and thinking about the smallest bite we can take. The simplest thing we could do right now is to probably write a simple class with a simple method that returns a simple message we could return to a user: "Hello World!" later. But where is a good place to start? A test of course!
 </p>
 <p>Inside the <b>src/test/kotlin</b> directory and under the <b>com.mmycodetuts.BloqBuster</b> package create a new package call <b>helloWorld</b>, and then create a new kotlin class <b>HelloWorldControllerTest.kt</b>. Now, create a test method clearly stating what it is that we want our test to verify that our class does. Something like <em>when calling get hello world then hello world is returned</em> should suffice.</p>
-<code>
+<pre><code>
 package com.mmycodetuts.BloqBuster.helloWorld
 
 import org.junit.jupiter.api.Test
@@ -23,5 +23,5 @@ import org.junit.jupiter.api.Test
 class HelloWorldControllerTest {
     
 }
-</code>
+</code></pre>
 
